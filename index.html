@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🎉 クイズで学ぼう！</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>🎉 クイズで学ぼう！</h1>
+    <p>ポップで楽しい学習サイトへようこそ</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#">🏠 ホーム</a></li>
+      <li><a href="#">🧠 クイズ一覧</a></li>
+      <li><a href="#">📚 解説集</a></li>
+      <li><a href="#">👩‍🏫 スタッフ向け</a></li>
+      <li><a href="#">📩 お問い合わせ</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="card">
+      <h2>🆕 新着クイズ</h2>
+      <ul>
+        <li><a href="#">🌍 地理クイズ（中学社会）</a></li>
+        <li><a href="#">🔬 化学基礎（高校理科）</a></li>
+        <li><a href="#">📕 英語文法チェック</a></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>📢 お知らせ</h2>
+      <p>2025年9月：AI連携型クイズ機能を追加しました！</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 クイズ学習サイト | 現場支援 by Kenzo</p>
+  </footer>
+
+  <script>
+    // PWA対応のService Worker登録（オプション）
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').then(() => {
+        console.log("Service Worker registered");
+      });
+    }
+  </script>
+</body>
+</html>
